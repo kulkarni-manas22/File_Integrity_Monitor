@@ -1,0 +1,91 @@
+================================================================================
+                      SERVER CONFIGURATION FILE
+                         web-prod-01.local
+                    Last Modified: 2024-06-12 14:32:00 UTC
+================================================================================
+
+[SYSTEM_INFORMATION]
+Hostname                    = web-prod-01.local
+OS                          = Ubuntu Server 22.04 LTS
+Kernel Version              = 5.15.0-91-generic
+Architecture                = x86_64
+Uptime                      = 245 days 14 hours 32 minutes
+
+[NETWORK_CONFIGURATION]
+Primary IP Address          = 192.168.10.42
+Subnet Mask                 = 255.255.255.0
+Gateway                     = 192.168.10.1
+DNS Server 1                = 8.8.8.8
+DNS Server 2                = 8.8.4.4
+MAC Address                 = 00:1A:2B:3C:4D:5E
+
+[SSH_SETTINGS]
+SSH Port                    = 2222
+SSH Protocol Version        = 2
+Root Login Permitted        = No
+Password Authentication     = No
+Public Key Authentication   = Yes
+Max Login Attempts          = 3
+Login Grace Time            = 120 seconds
+Idle Timeout                = 300 seconds
+
+[WEB_SERVER]
+Web Server Type             = Apache2 2.4.52
+Listening Port              = 80
+HTTPS Port                  = 443
+SSL/TLS Version             = TLSv1.2, TLSv1.3
+Certificate Authority       = Let's Encrypt
+Certificate Expiry Date     = 2025-09-15
+Document Root               = /var/www/html
+Max Workers                 = 256
+Min Spare Servers           = 8
+Max Spare Servers           = 16
+
+[FIREWALL]
+Firewall Status             = Enabled (UFW)
+Allow SSH                   = Yes (Port 2222)
+Allow HTTP                  = Yes (Port 80)
+Allow HTTPS                 = Yes (Port 443)
+Allow Outbound DNS          = Yes (Port 53)
+Block All Other Inbound     = Yes
+Default Policy              = DROP
+
+[LOGGING]
+Syslog Level                = INFO
+Apache Access Log           = /var/log/apache2/access.log
+Apache Error Log            = /var/log/apache2/error.log
+Auth Log                    = /var/log/auth.log
+Log Retention Policy        = 30 days
+Centralized Logging         = Enabled (rsyslog)
+
+[PERFORMANCE]
+Max Connections             = 512
+Connection Timeout          = 75 seconds
+Keep-Alive Timeout          = 15 seconds
+Max Request Workers         = 128
+Load Average Threshold      = 8.0
+
+[BACKUP_SCHEDULE]
+Daily Backup Time           = 02:00 UTC
+Weekly Full Backup          = Sunday 03:00 UTC
+Backup Destination          = /mnt/backup/daily
+Retention Period            = 14 days
+Backup Status               = Enabled
+Last Successful Backup      = 2024-06-12 02:15:00 UTC
+
+[MONITORING]
+Nagios Integration          = Enabled
+SNMP Monitoring             = Enabled
+SNMP Community String       = public
+Monitoring Agent            = netdata (Active)
+Alert Email                 = soc-team@techcorp.local
+
+[PATCHES_AND_UPDATES]
+Auto Security Updates       = Enabled
+Last Patch Applied          = 2024-06-10 15:30:00 UTC
+Kernel Security Updates     = Applied (2024-06-08)
+Next Scheduled Maintenance  = 2024-06-25 02:00 UTC
+
+================================================================================
+End of Configuration
+================================================================================

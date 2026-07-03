@@ -1,0 +1,37 @@
+{
+    "name": "File Integrity Monitor Report",
+    "Scan_info": {
+        "scan_date": "03-07-26",
+        "scan_time": "11:44:37",
+        "monitored_file": "monitored_files"
+    },
+    "Summary": {
+        "total_files": 5,
+        "unchanged_files": 5,
+        "modified_files": 0,
+        "new_files": 0,
+        "deleted_files": 0
+    },
+    "detailed_info": [
+        {
+            "filename": "employee_data.txt",
+            "status": "Unchanged"
+        },
+        {
+            "filename": "notes.txt",
+            "status": "Unchanged"
+        },
+        {
+            "filename": "passwords.txt",
+            "status": "Unchanged"
+        },
+        {
+            "filename": "server_config.txt",
+            "status": "Unchanged"
+        },
+        {
+            "filename": "website_index.txt",
+            "status": "Unchanged"
+        }
+    ]
+}

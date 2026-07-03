@@ -1,0 +1,31 @@
+================================================================================
+                    EMPLOYEE DATABASE - CONFIDENTIAL
+                    Last Updated: 2024-06-15
+================================================================================
+
+Employee ID | Name              | Department        | Email                      | Phone Ext
+------------|-------------------|-------------------|----------------------------|----------
+EMP001      | Michael Chen      | Engineering       | m.chen@techcorp.local      | 2101
+EMP002      | Sarah Williams    | Human Resources   | s.williams@techcorp.local  | 2205
+EMP003      | James Rodriguez   | Finance           | j.rodriguez@techcorp.local | 2310
+EMP004      | Emma Thompson     | Engineering       | e.thompson@techcorp.local  | 2102
+EMP005      | David Kumar       | Operations        | d.kumar@techcorp.local     | 2401
+EMP006      | Lisa Anderson     | Marketing         | l.anderson@techcorp.local  | 2501
+EMP007      | Robert Martinez   | Security          | r.martinez@techcorp.local  | 2150
+EMP008      | Jennifer Lee      | DevOps            | j.lee@techcorp.local       | 2103
+EMP009      | Christopher Bond  | Finance           | c.bond@techcorp.local      | 2311
+EMP010      | Amanda Foster     | Engineering       | a.foster@techcorp.local    | 2104
+EMP011      | Kevin O'Brien     | Administration    | k.obrien@techcorp.local    | 2600
+EMP012      | Michelle Young    | Quality Assurance | m.young@techcorp.local     | 2305
+EMP013      | Thomas Gray       | Network Admin     | t.gray@techcorp.local      | 2151
+EMP014      | Victoria Nash     | Database Admin    | v.nash@techcorp.local      | 2152
+EMP015      | Brandon Pierce    | Incident Response | b.pierce@techcorp.local    | 2153
+EMP016      | Rachel Sullivan   | Security         | r.sullivan@techcorp.local  | 2154
+EMP017      | Gregory Hayes     | Engineering       | g.hayes@techcorp.local     | 2105
+EMP018      | Nicole Washington | Marketing         | n.washington@techcorp.local| 2502
+EMP019      | Patrick Kelly     | Operations        | p.kelly@techcorp.local     | 2402
+EMP020      | Sophia Mitchell   | Compliance        | s.mitchell@techcorp.local  | 2700
+
+================================================================================
+End of Employee Database
+================================================================================

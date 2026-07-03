@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechCorp Solutions - Enterprise IT and Security Services">
+    <meta name="author" content="TechCorp Marketing Team">
+    <title>TechCorp Solutions - Enterprise IT and Security Services</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        header { background: linear-gradient(135deg, #0056b3 0%, #003f87 100%); color: white; padding: 20px 0; }
+        nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        nav ul { list-style: none; display: flex; gap: 30px; }
+        nav a { color: white; text-decoration: none; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: #ffc107; }
+        .logo { font-size: 24px; font-weight: bold; }
+        .hero { background: linear-gradient(135deg, #0056b3 0%, #003f87 100%); color: white; padding: 80px 20px; text-align: center; }
+        .hero h1 { font-size: 48px; margin-bottom: 20px; }
+        .hero p { font-size: 18px; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto; }
+        .btn { background: #ffc107; color: #003f87; padding: 12px 30px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; text-decoration: none; }
+        .btn:hover { background: #ffed4e; }
+        .services { max-width: 1200px; margin: 60px auto; padding: 0 20px; }
+        .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .service-card { background: #f8f9fa; padding: 30px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .service-card h3 { color: #0056b3; margin-bottom: 15px; }
+        .service-card p { color: #666; line-height: 1.8; }
+        footer { background: #333; color: white; text-align: center; padding: 30px 20px; margin-top: 60px; }
+        footer p { margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">TechCorp Solutions</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Enterprise IT & Cybersecurity Solutions</h1>
+        <p>Protecting your organization with cutting-edge security technologies and expert-driven strategies.</p>
+        <button class="btn">Request Demo</button>
+    </section>
+
+    <section class="services" id="services">
+        <h2 style="text-align: center; margin-bottom: 40px; color: #0056b3; font-size: 32px;">Our Services</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Network Security</h3>
+                <p>Advanced firewall management, intrusion detection, and network segmentation strategies tailored to your organization's unique infrastructure requirements.</p>
+            </div>
+            <div class="service-card">
+                <h3>Security Operations Center (SOC)</h3>
+                <p>24/7 threat monitoring, incident response, and forensic analysis powered by AI-driven threat intelligence and expert security analysts.</p>
+            </div>
+            <div class="service-card">
+                <h3>Cloud Security</h3>
+                <p>Comprehensive cloud infrastructure protection across AWS, Azure, and GCP with compliance management and data encryption solutions.</p>
+            </div>
+            <div class="service-card">
+                <h3>Vulnerability Management</h3>
+                <p>Continuous scanning, penetration testing, and remediation guidance to identify and eliminate security risks before exploitation.</p>
+            </div>
+            <div class="service-card">
+                <h3>Incident Response</h3>
+                <p>Rapid response to security incidents with forensic investigation, containment strategies, and post-incident recovery planning.</p>
+            </div>
+            <div class="service-card">
+                <h3>Compliance & Audit</h3>
+                <p>ISO 27001, HIPAA, PCI-DSS compliance management with regular audits and documentation support for regulatory requirements.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: #f8f9fa; padding: 60px 20px; margin-top: 60px;">
+        <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
+            <h2 style="color: #0056b3; margin-bottom: 20px; font-size: 32px;">Why Choose TechCorp?</h2>
+            <p style="color: #666; max-width: 700px; margin: 0 auto; line-height: 1.8;">
+                With over 15 years of industry expertise, TechCorp Solutions has protected thousands of organizations across finance, healthcare, retail, and technology sectors. Our team of certified security professionals delivers measurable results.
+            </p>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2024 TechCorp Solutions. All rights reserved.</p>
+        <p>Phone: +1-800-555-0147 | Email: info@techcorp.local</p>
+        <p>Address: 456 Enterprise Boulevard, Tech Valley, CA 94025</p>
+        <p>Security Contact: security@techcorp.local</p>
+    </footer>
+</body>
+</html>
